@@ -1577,6 +1577,13 @@
       "quotes": [["\\\"", "\\\""]],
       "extensions": ["res", "resi"]
     },
+    "Risp": {
+      "name": "Risp",
+      "line_comment": ["//"],
+      "multi_line_comments": [["/*", "*/"]],
+      "quotes": [["\\\"", "\\\""], ["'", "'"], ["`", "`"]],
+      "extensions": ["risp"]
+    },
     "ReStructuredText": {
       "blank": true,
       "extensions": ["rst"]

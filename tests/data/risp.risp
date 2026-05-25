@@ -1,0 +1,26 @@
+// 26 lines, 9 code, 12 comments, 5 blanks
+
+/*
+ * /* Nested comment
+ * // single line comment
+ * */
+
+/*
+
+fn add(a: u64, b: u64): u64 {
+  return a + b
+}
+*/
+
+fn area(width: u64, height: u64): u64 {
+  width * height
+}
+
+fn main(): i32 {
+  let w: u64 = 20
+  let h: u64 = 20
+  println(`area: ${area(w, h)}`) // 400
+
+  // Comment
+  return 0
+}
